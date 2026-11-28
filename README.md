@@ -51,7 +51,7 @@ favicon はインライン SVG（自己完結）。OGP 画像（`assets/ogp.png`
 
 テストは `index.html` から関数を抽出して実ソースを検証するため、単一ファイル構成は維持している。テストを仕様の台帳とみなし、3 層に分ける。
 
-- `test/spec/`: 約束の台帳。ここにある挙動が仕様で、各テストに対応 issue 番号を併記する（名前生成 `formatName`、スクショ推定の式 `ivFromCounts` など）。`next_issue_test.py` は開発フロー雛形の選択規則なので、対応 issue は無い
+- `test/spec/`: 約束の台帳。ここにある挙動が仕様で、各テストに対応 issue 番号を併記する（名前生成 `formatName`、スクショ推定の式 `ivFromCounts` など）
 - `test/unit/`: 実装都合のテスト。自由に変更・削除してよい（スクショのバー検出の判定など）
 - `test/invariants/`: システム全体を走査する横断不変条件
 
@@ -72,7 +72,6 @@ git config core.hooksPath .githooks
 
 ## issue 運用
 
-- 1 issue = 1 セッションで進める。着手する issue は `python3 scripts/next-issue.py` で選ぶ
 - issue には優先度ラベル `P0` / `P1` / `P2` を必ず 1 つ付ける。着手中は `in-progress` ラベルを付けてアサインする
 - 他の issue 待ちのときは、本文に `Blocked by #N` 行を書く
-- リリース単位はマイルストーン（マイルストーン名 = タグ名）。残りが 0 になったら `sh scripts/release.sh <タグ>` で版を切る
+- リリース単位はマイルストーン（マイルストーン名 = タグ名）
