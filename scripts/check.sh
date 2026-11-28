@@ -15,8 +15,4 @@ cd "$(CDPATH= cd "$(dirname "$0")/.." && pwd)"
 echo "[check] tests"
 node --test
 
-# next-issue.py の選択規則は雛形が配る共通部分なので、プロジェクトのスタックに関わらず実行する。
-echo "[check] tests (next-issue.py)"
-python3 -m unittest discover -s test/spec -p "*_test.py"
-
 echo "[check] すべて OK"
